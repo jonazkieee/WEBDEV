@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Home</title>
+    <style>
+        /* === Global (Sky Blue Theme) === */
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background-color: #e6f3ff; /* light sky blue background */
+            color: #1e293b; /* dark blue-gray text */
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            background: #ffffff; /* white card */
+            border-radius: 16px;
+            box-shadow: 0 0 25px rgba(56, 189, 248, 0.3); /* soft sky-blue glow */
+            padding: 30px;
+            max-width: 500px;
+            text-align: center;
+        }
+
+        h1 {
+            color: #0284c7; /* bright blue title */
+            margin-bottom: 20px;
+        }
+
+        a {
+            display: inline-block;
+            text-decoration: none;
+            color: #ffffff; /* white text */
+            font-weight: bold;
+            padding: 12px 20px;
+            background-color: #38bdf8; /* sky blue button */
+            border-radius: 12px;
+            transition: background 0.3s, transform 0.2s;
+            box-shadow: 0 4px 10px rgba(56, 189, 248, 0.4);
+        }
+
+        a:hover {
+            background-color: #0ea5e9; /* deeper blue on hover */
+            color: #fff;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(56, 189, 248, 0.6);
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>Welcome to Public Home Page</h1>
+    <a th:href="@{/secure}">Go to Secure Page</a>
+</div>
+</body>
+</html>
